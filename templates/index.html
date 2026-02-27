@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maintenance Log Intelligence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tools"></i> Maintenance Log Intelligence</h1>
+            <p>Fault Prediction Dashboard</p>
+        </header>
+        <div class="main-grid">
+            <div class="panel">
+                <h2><i class="fas fa-search"></i> Analyze Log</h2>
+                <textarea id="logInput" placeholder="Enter maintenance log..."></textarea>
+                <button onclick="analyzeLog()">✨ Analyze</button>
+                <div id="results" style="display:none;">
+                    <div class="prediction-card">
+                        <h3>Predicted Fault</h3>
+                        <div id="faultPrediction" class="fault-label"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="panel">
+                <h2><i class="fas fa-chart-bar"></i> Stats</h2>
+                <div id="stats"></div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
