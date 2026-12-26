@@ -32,10 +32,6 @@ This project was designed and deployed under industrial hackathon conditions wit
 
 ---
 
-## 🚀 Live Demo
-
-🌐 **Try the live system:**
-https://Chaithanya24.pythonanywhere.com
 
 ### Example Predictions
 
